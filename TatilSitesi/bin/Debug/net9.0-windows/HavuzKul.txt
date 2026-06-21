@@ -1,0 +1,9 @@
+2025-05-25 01:51;1202;das;kullandırılmadı
+2025-05-25 01:51;1202;asd;kullandırılmadı
+2025-05-25 01:51;1202;das;kullandırılmadı
+2025-05-25 01:52;1231;dasasd;kullandırılmadı
+2025-05-25 01:52;1202;das;kullandırıldı
+2025-05-25 01:52;1231;dasasd;kullandırıldı
+2025-05-25 02:36;1000;ahme;kullandırılmadı
+2025-05-25 02:36;1010;asd;kullandırılmadı
+2025-05-25 19:26;1210;asdaw;kullandırılmadı

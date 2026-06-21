@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="TatilSitesi.Mekan">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAAAAAAAAAgAAEACAAQAAAAAAAAAAAAAAAAAAAAgA=</HashCode>
+      <FileName>Mekan.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi.Daire">
+    <Position X="1.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AEAAIAAAAAAAAAAEAAAAAAAAAAAAAAgAAAAAAAAAAAA=</HashCode>
+      <FileName>Daire.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Fitness">
+    <Position X="6.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Fitness.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi.Havuz">
+    <Position X="3.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Havuz.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi.Oturan">
+    <Position X="4" Y="6.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEAAAAAAAEEAAAAAAAAAAAAAAAEAAAAAABAAI=</HashCode>
+      <FileName>Oturan.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi.AileReisi">
+    <Position X="1.5" Y="9.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>AileReisi.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi.Misafir">
+    <Position X="6.5" Y="9.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Misafir.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi.DaireIslemleri">
+    <Position X="8.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAIAEAAAAAAAAAIAAAAAKAAAAAAQAAAAAgAIAAIABA=</HashCode>
+      <FileName>DaireIslemleri.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi._ndp_proje_yariyil2.Helpers.FormHelpers">
+    <Position X="15.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAiAAAAAAAAAAAAAAAAAAKAAAAAAgAgAA=</HashCode>
+      <FileName>formhelpers.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi.Odeme">
+    <Position X="4" Y="11.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAAAAAAEEACAAAAAAABAAAAAAAAAAIAAAAA=</HashCode>
+      <FileName>Odeme.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi.OdemeIslemleri">
+    <Position X="10.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAAAAAAFAIAAAgAAAAAMAAAAAAIAABIAAAAAA=</HashCode>
+      <FileName>OdemeIslemleri.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi.OturanIslemleri">
+    <Position X="12.25" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAAAAABQAIAAAgAAAAACAAAAAAAAAAoAACEAA=</HashCode>
+      <FileName>OturanIslemleri.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi.TesisKullanimiIslemleri">
+    <Position X="14" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>TesisKullanimiIslemleri.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TatilSitesi.ThemeManager">
+    <Position X="17.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAABAAAAAAAgAAAAAAAAAAAAAAAAAABAA=</HashCode>
+      <FileName>ThemeManager.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
